@@ -1,0 +1,9 @@
+
+# --- Added by GitHub Auto-Pilot ---
+.env
+.env.*
+*.pem
+*.key
+venv/
+.venv/
+node_modules/
